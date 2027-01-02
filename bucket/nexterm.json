@@ -1,5 +1,5 @@
 {
-    "version": "2.1.4",
+    "version": "2.1.5",
     "description": "An integrated terminal workspace for SSH, WinRM, SFTP, Docker, databases and AI.",
     "homepage": "https://github.com/Hello-CTF/NexTerm",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Hello-CTF/NexTerm/releases/download/v2.1.4/nexterm-desktop_windows_amd64_2.1.4.exe#/dl.7z",
-            "hash": "b5ef1adbe8253eabc73fa7aeb00502d6bbc4a03e357ca1c58211838fb2d8ab9f",
+            "url": "https://github.com/Hello-CTF/NexTerm/releases/download/v2.1.5/nexterm-desktop_windows_amd64_2.1.5.exe#/dl.7z",
+            "hash": "e3de3873120408247a8b54a47222b6dde765f644e0486010a64c3704a692302a",
             "bin": [
                 [
                     "nexterm-desktop-windows-amd64.exe",
@@ -24,8 +24,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/Hello-CTF/NexTerm/releases/download/v2.1.4/nexterm-desktop_windows_arm64_2.1.4.exe#/dl.7z",
-            "hash": "36d5fab8c8c691c12204be0a84856384b15546c886982a4b28e544fe0b1d4cee",
+            "url": "https://github.com/Hello-CTF/NexTerm/releases/download/v2.1.5/nexterm-desktop_windows_arm64_2.1.5.exe#/dl.7z",
+            "hash": "432d5b73003b7a1b6172460b5c3acbff416e34147724bd40f3749038c2d7b36a",
             "bin": [
                 [
                     "nexterm-desktop-windows-arm64.exe",
